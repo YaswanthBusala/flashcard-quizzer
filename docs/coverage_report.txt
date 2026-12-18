@@ -19,4 +19,4 @@ utils\file_handler.py      38      0      8      0   100%
 TOTAL                     523      0    114      0   100%
 Coverage HTML written to dir htmlcov
 Required test coverage of 80.0% reached. Total coverage: 100.00%
-97 passed in 4.94s
+97 passed in 3.85s

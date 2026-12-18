@@ -1,6 +1,6 @@
 # AI-Assisted Development Project Report
 
-**Student Name:** [Your Name]
+**Student Name:** Yaswanth Busala
 **Project Title:** Flashcard Quizzer - an adaptive terminal flashcard trainer
 **Date:** December 16, 2026
 

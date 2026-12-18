@@ -1,0 +1,24 @@
+﻿Code quality verification - 2026-12-16 18:27
+
+$ python -m black --check .
+All done! ✨ 🍰 ✨
+17 files would be left unchanged.
+exit code: 0
+
+$ python -m isort --check-only .
+Skipped 6 files
+exit code: 0
+
+$ python -m flake8 .
+exit code: 0 (no output = no errors)
+
+$ python -m mypy .
+Success: no issues found in 17 source files
+exit code: 0
+
+$ python -m bandit -q -r . -x ./venv,./tests
+exit code: 0 (no output = no issues)
+
+$ python -m pytest --cov=.
+Required test coverage of 80.0% reached. Total coverage: 100.00%
+97 passed in 3.85s

@@ -199,7 +199,7 @@ python -m bandit -r . -x ./venv,./tests
 Current status: **97 tests, 100% statement and branch coverage**
 (`fail_under = 80` is enforced), zero black/isort/flake8/mypy/bandit
 findings. The latest coverage output is saved in
-[docs/coverage_report.txt](docs/coverage_report.txt).
+[docs/coverage_report.txt](docs/coverage_report.txt), and the lint/type-check output in [docs/quality_report.txt](docs/quality_report.txt).
 
 > Windows note: if isort warns about `charmap` codecs, set
 > `PYTHONUTF8=1` (PowerShell: `$env:PYTHONUTF8 = "1"`).
