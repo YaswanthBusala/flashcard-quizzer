@@ -1,0 +1,22 @@
+﻿........................................................................ [ 74%]
+.........................                                                [100%]
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.4-final-0 _______________
+
+Name                    Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------
+cli.py                     92      0     14      0   100%
+data_loader.py             64      0     28      0   100%
+history.py                 52      0     16      0   100%
+main.py                     8      0      0      0   100%
+models.py                  15      0      0      0   100%
+quiz_engine.py            132      0     20      0   100%
+stats.py                   46      0      8      0   100%
+ui.py                      76      0     20      0   100%
+utils\__init__.py           0      0      0      0   100%
+utils\file_handler.py      38      0      8      0   100%
+-------------------------------------------------------------------
+TOTAL                     523      0    114      0   100%
+Coverage HTML written to dir htmlcov
+Required test coverage of 80.0% reached. Total coverage: 100.00%
+97 passed in 4.94s

@@ -1,0 +1,16 @@
+{
+  "cards": [
+    {"front": "LB", "back": "Load Balancer"},
+    {"front": "VM", "back": "Virtual Machine"},
+    {"front": "SLA", "back": "Service Level Agreement"},
+    {"front": "SLO", "back": "Service Level Objective"},
+    {"front": "RTO", "back": "Recovery Time Objective"},
+    {"front": "RPO", "back": "Recovery Point Objective"},
+    {"front": "CI/CD", "back": "Continuous Integration and Continuous Delivery"},
+    {"front": "IaC", "back": "Infrastructure as Code"},
+    {"front": "NAT", "back": "Network Address Translation"},
+    {"front": "DHCP", "back": "Dynamic Host Configuration Protocol"},
+    {"front": "LDAP", "back": "Lightweight Directory Access Protocol"},
+    {"front": "SMTP", "back": "Simple Mail Transfer Protocol"}
+  ]
+}

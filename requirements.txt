@@ -1,0 +1,17 @@
+# Runtime: the application itself uses only the Python standard library
+# (Python 3.10+). Everything below is development/quality tooling.
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Formatting and linting
+black>=22.0.0
+isort>=5.10.0
+flake8>=5.0.0
+
+# Type checking
+mypy>=1.0.0
+
+# Security linting
+bandit>=1.7.0
